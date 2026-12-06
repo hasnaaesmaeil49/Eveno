@@ -1,6 +1,6 @@
-# Eveno – Event Management Mobile Application
+# Evento – Event Management Mobile Application
 
-Eveno is a mobile application developed as a graduation project at Al-Azhar University. It is designed to support event management and reservations using Flutter and Firebase.
+Evento is a mobile application developed as a graduation project at Al-Azhar University. It is designed to support event management and reservations using Flutter and Firebase.
 
 🚀 Technologies Used
 
